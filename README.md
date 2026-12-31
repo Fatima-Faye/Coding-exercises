@@ -1,2 +1,2 @@
-#exercices de code
+# exercices de code
 mes premiers exercices de programmation 
